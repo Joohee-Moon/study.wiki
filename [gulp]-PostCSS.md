@@ -33,7 +33,7 @@ autoprefixer({browsers: ['last 2 version']}),
 
 ---
 
-#### *2. etc...* **postcss error : promise is not defined**
+#### *2. postcss error : promise is not defined**
 
 node.js 0.10.xx 버전에서 PostCSS 를 사용할 때 생기는 이슈입니다.
 
