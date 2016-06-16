@@ -35,7 +35,7 @@ autoprefixer({browsers: ['last 2 version']}),
 
 #### *2. etc...* **postcss error : promise is not defined**
 
-node.js 0.10.** 버전에서 PostCSS 를 사용할 때 생기는 이슈입니다.
+node.js 0.10.xx 버전에서 PostCSS 를 사용할 때 생기는 이슈입니다.
 
 
 > ​Node.js 0.10 and the Promise API
@@ -60,4 +60,4 @@ var postcss = require('postcss');
 
 #### * 참고
 
-https://www.sitepoint.com/7-postcss-plugins-to-ease-you-into-postcss/
+> https://www.sitepoint.com/7-postcss-plugins-to-ease-you-into-postcss/
